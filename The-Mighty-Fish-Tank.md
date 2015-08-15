@@ -1,5 +1,5 @@
 #Fish Tank
-The fish tank (![Fish tank image](https://github.com/NoNotCar/monolith/blob/master/Assets/Fishery/FISHTANK.png)) is used for producing large amount of fish. When a fish is inputted into a fish tank, after a delay of around a minute a large quantity of fish will be produced. An example fish tank setup (Old version, see WARNING) is shown below.  
+The fish tank (![Fish tank image](https://github.com/NoNotCar/monolith/blob/master/Assets/Fishery/FISHTANK.png)) is used for producing large amount of fish. When a fish is inputted into a fish tank, after a delay of around a minute a large quantity of fish will be produced. An example fish tank setup is shown below.  
 ![Screenshot](https://github.com/NoNotCar/monolith/blob/master/Assets/Screenshots/5.png)  
 As you can see, a combined input/output is used to feed fish back into the fish tank and an electric output is used to output fish quickly (fish tanks output around 100 fish a cycle).
 ##WARNING
